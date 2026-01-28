@@ -1,0 +1,64 @@
+.foot{
+    display: flex;
+    align-items: center;
+    
+    border-bottom: 0.5px solid rgb(139, 0, 154);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    top: 0;
+    width: 1650px;
+    gap: 300px;
+    margin-top: 15px;
+    text-align: center;
+    padding-left: 80px;
+    padding-right: 50px;
+}
+.yt1{
+    height: 110px;
+    width: 110px;
+    padding-left: 60px;
+}
+.bgbk{
+   height: 110px;
+    width: 110px;
+
+}
+.emk{
+    height: 110px;
+    width: 110px;
+}
+.df{
+    height: 110px;
+    width: 110px;
+}
+.comp{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+.close{
+    text-align: center;
+}
+.ending{
+    height: 190px;
+    width: 240px;
+}
+.end{
+    background: rgb(233, 130, 71);
+}
+.sap{
+      height: 130px;
+    width: 140px;
+}
+.gram{
+    height: 110px;
+    width: 120px;
+}   
+.link{
+     height: 110px;
+    width: 120px;
+} 
+.face{
+     height: 110px;
+    width: 120px;
+}
